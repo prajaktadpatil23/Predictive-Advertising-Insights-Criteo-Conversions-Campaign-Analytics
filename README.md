@@ -192,8 +192,8 @@ Jupyter Notebook
 
 ##  Author
 
-**Aditya Desai**
-- GitHub: [@Aditya-Desai09](https://github.com/Aditya-Desai09)
+**Prajakta Patil**
+- GitHub: [@prajaktadpatil23](https://github.com/prajaktadpatil23)
 - Location: Pune, Maharashtra, India
 - Project: PG-DBDA (Post Graduate Diploma in Big Data Analytics)
 
@@ -216,5 +216,5 @@ This project is licensed under the MIT License.
 ##  Contact
 
 For questions or collaboration:
-- Gmail: [adidesai119@gmail.com](mailto:adidesai119@gmail.com)
+- Gmail: [prajaktadipakpatil123@gmail.com](mailto:prajaktadipakpatil123@gmail.com)
 
